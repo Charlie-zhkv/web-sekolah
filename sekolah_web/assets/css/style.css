@@ -1,0 +1,62 @@
+.hero{
+height:70vh;
+background:url('../images/sample.jpg') center/cover no-repeat;
+position:relative;
+}
+
+.overlay{
+background:rgba(0,0,0,0.6);
+height:100%;
+display:flex;
+align-items:center;
+}
+
+.navbar{
+padding:15px 0;
+}
+
+.navbar-brand{
+font-size:1.4rem;
+letter-spacing:1px;
+}
+
+.card{
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+footer a:hover{
+text-decoration:underline;
+opacity:0.8;
+}
+
+/* slide vertikal berita */
+.vertical-news-wrapper{
+overflow:hidden;
+height:600px;
+}
+
+/* Stack berita */
+.news-stack{
+display:flex;
+flex-direction:column;
+}
+
+/* Vertical Slide Trick */
+#verticalNewsCarousel .carousel-item-next,
+#verticalNewsCarousel .active.carousel-item-end{
+transform: translateY(100%);
+}
+
+#verticalNewsCarousel .carousel-item-prev,
+#verticalNewsCarousel .active.carousel-item-start{
+transform: translateY(-100%);
+}
+
+#verticalNewsCarousel .carousel-item{
+transition: transform 0.7s ease;
+}
